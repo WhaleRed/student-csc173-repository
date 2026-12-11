@@ -136,9 +136,9 @@ For each station: the claim the listener checked, slide, ✅/❌, listener's ini
 
 | Station | Claim the listener checked | Slide | ✅/❌ | Listener's initials | Quiz answer right? |
 |---|---|---|---|---|---|
-| A | The total reward in the episode is 0+1+5+0+10 = 16, but the discounted return G₀ with γ = 0.9 is 11.511, because later rewards are weighted by γᵏ. | 6–7 | ✅ | AM | The total reward is the plain sum (16). G₀ is smaller because each reward is discounted by γᵏ: 0 + 0.9 + 4.05 + 0 + 6.561 = 11.511. |
+| A | The total reward in the episode is 0+1+5+0+10 = 16, but the discounted return G₀ with γ = 0.9 is 11.511, because later rewards are weighted by γᵏ. | 6–7 | ✅ | AJ | The total reward is the plain sum (16). G₀ is smaller because each reward is discounted by γᵏ: 0 + 0.9 + 4.05 + 0 + 6.561 = 11.511. |
 | B | As the number of states or action increases, the difficulty level of learning increases. Classical reinforcement learning techniques such as Q-learning become inefficient since calculating and storing the Q values for all state-action pairs requires huge amounts of memory and computation. | 10-13 | ✅ | AG | 	Vπ(s) is the expected return from state s following π. Qπ(s, a) is the expected return from s after taking action a first, then following π. |
-| C | Q(s₈, Right) = 0.9 × (10 + 0.9×0) + 0.05×0 + 0.05×0 = 9.0, so Right is the greedy action in s₈ on the first sweep. | 16–18 | ✅ | AM| 	Right, with Q(s₈, Right) = 9.0 (Up and Left are 0.5, Down is −0.5667). |
+| C | Q(s₈, Right) = 0.9 × (10 + 0.9×0) + 0.05×0 + 0.05×0 = 9.0, so Right is the greedy action in s₈ on the first sweep. | 16–18 | ✅ | AJ| 	Right, with Q(s₈, Right) = 9.0 (Up and Left are 0.5, Down is −0.5667). |
 | D | Value functions help provide an evaluation and an improvement of the policy. State-value functions (V) evaluate the value of a certain state, while action-value functions (Q) evaluate a certain action in a given state. They enable the agent to make optimal decisions in order to achieve higher cumulative rewards. | 22-27| ✅ | AG | The number of possible screens is astronomically large, so a table can't store them or generalise to unseen ones. A neural network approximates Q (or π) across similar states. |
 
 ## Catch the AI
