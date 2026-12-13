@@ -1,7 +1,7 @@
 # CSC173 Deep Computer Vision Project Progress Report
 **Student:** Andrei Jagonia, 2023-0241  
 **Date:** 13/12/2026  
-**Repository:** [Your GitHub repository URL]  
+**Repository:** https://github.com/WhaleRed/CSC173-DeepCV-Jagonia <br>
 **Project:** ChessVision — Visual Chessboard State Recognizer
 
 
@@ -29,7 +29,7 @@
 - **Training configuration:** 15 epochs, batch size 128, AdamW optimizer, initial learning rate 0.001, cross-entropy loss, mixed precision, and early stopping patience of 3.
 - **Best checkpoint:** Epoch 13, with 99.20% validation square accuracy.
 
-**Training Curves (so far)**
+**Training Curves (so far)** <br>
 ![Loss Curve](images/loss_curve.png)
 ![Accuracy Curve](images/accuracy_curve.png)
 
@@ -43,7 +43,7 @@
 | Macro F1-Score | — | 0.9855 | 0.9849 |
 | Full-Board FEN Exact Match | — | 70.89% | 66.44% |
 
-*Note: Square accuracy and macro F1-score are used instead of mAP because the model performs multi-class square classification, not object detection. Dashes indicate metrics not reported in the notebook for that split.*
+*— indicates that the metric was not calculated for the corresponding dataset split.*
 
 **Additional evaluation results:**
 - 194 of 292 test boards were recognized perfectly; 18,533 of 18,688 test squares were classified correctly.
