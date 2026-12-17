@@ -192,13 +192,12 @@ The benchmark excludes image loading, manual corner selection, and visualization
 
 ![Reconstructed Board](images/reconstructed_board.svg)
 
+![View confidence heatmap](images/external_confidence.png)
+
 **External Chessboard Image:**
 
 ![External Recognition Demo](images/external_recognition.png)
 
-*The external starting-position photograph demonstrates the limitations of synthetic-only training.*
-
-[View confidence heatmap](images/external_confidence.png)
 
 
 ## Discussion
