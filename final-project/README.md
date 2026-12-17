@@ -289,4 +289,4 @@ The notebook uses Google Colab-specific modules for Drive mounting, uploads, and
 
 ## GitHub Pages
 
-Project site: GitHub Pages URL HEere
+Project site: [GitHub Page URL Here](https://whalered.github.io/student-csc173-repository/final-project/)
