@@ -199,7 +199,6 @@ The benchmark excludes image loading, manual corner selection, and visualization
 ![External Recognition Demo](images/external_recognition.png)
 
 
-
 ## Discussion
 - **Strengths:** The fine-tuned classifier achieved 99.17% test square accuracy, with near-perfect occupancy recognition. The lightweight inference model was exported and verified to reproduce the trained model's outputs.
 - **Limitations:** Full-board exact match was lower at 66.44% because a single incorrect square changes the entire FEN piece placement. The system requires supplied board corners, and performance on one external photo was lower at 79.69%. Generalization across real chess sets and camera conditions remains unverified.
