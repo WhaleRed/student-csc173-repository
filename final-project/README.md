@@ -182,7 +182,7 @@ The benchmark excludes image loading, manual corner selection, and visualization
 
 ### Demo
 
-**Video:** Video demo link
+**Video:** [Video demo link](https://youtu.be/i03jQLPe4WQ)
 
 ![Recognition Demo](images/recognition.png)
 
